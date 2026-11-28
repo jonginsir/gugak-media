@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:12",
+ "generated": "2026-11-29T00:15",
  "next_draft": "11/29 (일) 09:00",
  "draft_days": [
   "월",
@@ -468,11 +468,11 @@
    "st": "wait"
   },
   "chief": {
-   "total": 1,
-   "today": 0,
-   "unit": "일",
-   "now": "최근 점검 2026-11-27",
-   "st": "idle"
+   "total": 2,
+   "today": 9,
+   "unit": "건",
+   "now": "오늘 점검 9건 · 형 확인 4건 · 멈춤 1건",
+   "st": "err"
   },
   "arrange": {
    "total": 29,
