@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:36",
+ "generated": "2026-11-28T20:45",
  "next_draft": "11/29 (일) 09:00",
  "draft_days": [
   "월",
@@ -19,11 +19,11 @@
  ],
  "topics_left": 8,
  "counts": {
-  "published": 5,
-  "week": 5,
+  "published": 6,
+  "week": 6,
   "week_target": 7,
-  "pending": 4,
-  "problems": 1,
+  "pending": 3,
+  "problems": 2,
   "chars": 1399
  },
  "posts": [
@@ -229,12 +229,12 @@
    "id": "20261128-1210-좀비추격-RUN-v2",
    "title": "RUN · 국악기로 그린 좀비 추격 (수정본)",
    "topic": "RUN · 국악기로 그린 좀비 추격 (수정본)",
-   "state": "sent",
+   "state": "partial",
    "created": "2026-11-28T12:38:59",
-   "updated": null,
+   "updated": "2026-11-28T20:45:51",
    "chars": 0,
    "sources": 0,
-   "approved": false,
+   "approved": true,
    "design": {
     "ok": false,
     "slides": 0,
@@ -246,12 +246,18 @@
     "threads": {
      "ok": false,
      "link": null,
-     "error": null
+     "error": "GitHub 업로드 실패 HTTP 403"
     },
     "instagram": {
      "ok": false,
      "link": null,
      "error": null
+    },
+    "naver": {
+     "ok": false,
+     "link": null,
+     "error": null,
+     "waiting": true
     }
    }
   },
@@ -491,10 +497,10 @@
    "st": "idle"
   },
   "approve": {
-   "total": 6,
-   "today": 5,
+   "total": 7,
+   "today": 6,
    "unit": "건",
-   "now": "승인 기다리는 초안 4건",
+   "now": "승인 기다리는 초안 3건",
    "st": "wait"
   },
   "chief": {
@@ -522,7 +528,7 @@
    "total": 5,
    "today": 4,
    "unit": "건",
-   "now": "실패 1건 확인 필요",
+   "now": "실패 2건 확인 필요",
    "st": "err",
    "link": "https://www.threads.com/@composer.gugak/post/DgSKJYuP-VZ"
   },
@@ -538,7 +544,7 @@
    "total": 1,
    "today": 0,
    "unit": "건",
-   "now": "PC 대기 5건",
+   "now": "PC 대기 6건",
    "st": "wait",
    "link": "https://blog.naver.com/PostView.naver?blogId=composer_gugak&Redirect=View&logNo=224493584590&categoryNo=1&isAfterWrite=true&isMrblogPost=false&isHappyBeanLeverage=true&contentLength=10865"
   },
