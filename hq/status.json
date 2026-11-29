@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:21",
+ "generated": "2026-11-29T09:22",
  "next_draft": "11/30 (월) 09:00",
  "draft_days": [
   "월",
@@ -11,13 +11,13 @@
   "일"
  ],
  "topics": [
+  "장단이란 무엇인가: 세마치와 굿거리",
   "판소리 다섯 바탕 한눈에 보기",
   "정간보 읽는 법",
   "가야금 12현과 25현의 차이",
-  "지역마다 다른 아리랑",
-  "해금은 왜 두 줄일까"
+  "지역마다 다른 아리랑"
  ],
- "topics_left": 7,
+ "topics_left": 8,
  "counts": {
   "published": 6,
   "week": 6,
@@ -27,66 +27,6 @@
   "chars": 1399
  },
  "posts": [
-  {
-   "id": "20261129-0920-장단이란-무엇인가-세마치와-굿거리",
-   "title": "장단이란 무엇인가: 세마치와 굿거리",
-   "topic": "장단이란 무엇인가: 세마치와 굿거리",
-   "state": "rejected",
-   "created": "2026-11-29T09:20:35",
-   "updated": null,
-   "chars": 1374,
-   "sources": 4,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "오방 적황",
-    "refs": 2,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
-  {
-   "id": "20261129-0911-장단이란-무엇인가-세마치와-굿거리",
-   "title": "장단이란 무엇인가: 세마치와 굿거리",
-   "topic": "장단이란 무엇인가: 세마치와 굿거리",
-   "state": "rejected",
-   "created": "2026-11-29T09:11:09",
-   "updated": null,
-   "chars": 1311,
-   "sources": 3,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "오방 적황",
-    "refs": 2,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
   {
    "id": "20261128-1940-짐노페디-시나위",
    "title": "짐노페디 · 시나위 (1분 릴스)",
@@ -486,38 +426,38 @@
  ],
  "roles": {
   "plan": {
-   "total": 15,
-   "today": 2,
+   "total": 13,
+   "today": 0,
    "unit": "건",
-   "now": "다음 주제: 판소리 다섯 바탕 한눈에 보기",
+   "now": "다음 주제: 장단이란 무엇인가: 세마치와 굿거리",
    "st": "idle"
   },
   "draft": {
-   "total": 9831,
-   "today": 2685,
+   "total": 7146,
+   "today": 0,
    "unit": "자",
-   "now": "최근: 장단이란 무엇인가: 세마치와 굿거리",
+   "now": "최근: 짐노페디 · 시나위 (1분 릴스)",
    "st": "idle"
   },
   "check": {
-   "total": 33,
-   "today": 7,
+   "total": 26,
+   "today": 0,
    "unit": "개",
-   "now": "최근 출처 4개 통과",
+   "now": "최근 출처 0개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 23,
-   "today": 6,
+   "total": 17,
+   "today": 0,
    "unit": "건",
-   "now": "최근 참고 2건 · 공공 사진 1장",
+   "now": "최근 참고 0건",
    "st": "idle"
   },
   "design": {
-   "total": 42,
-   "today": 12,
+   "total": 30,
+   "today": 0,
    "unit": "장",
-   "now": "최근 오방 적황 6장",
+   "now": "기본 카드로 진행",
    "st": "idle"
   },
   "approve": {
@@ -538,7 +478,7 @@
    "total": 29,
    "today": 0,
    "unit": "개",
-   "now": "최근 편곡: 바람 · 25현가야금 독주 (작곡가 확인 전 초안)",
+   "now": "최근 편곡: 왕벌의 비행 · 휘모리 150bpm · 양금 선율 · 거문고·아쟁 베이 (작곡가 확인 전 초안)",
    "st": "idle"
   },
   "video": {
