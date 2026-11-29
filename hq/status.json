@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:45",
+ "generated": "2026-11-30T00:00",
  "next_draft": "11/30 (월) 09:00",
  "draft_days": [
   "월",
@@ -20,7 +20,7 @@
  "topics_left": 7,
  "counts": {
   "published": 6,
-  "week": 6,
+  "week": 0,
   "week_target": 7,
   "pending": 3,
   "problems": 0,
@@ -487,35 +487,35 @@
  "roles": {
   "plan": {
    "total": 15,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 판소리 다섯 바탕 한눈에 보기",
    "st": "idle"
   },
   "draft": {
    "total": 9831,
-   "today": 2685,
+   "today": 0,
    "unit": "자",
    "now": "최근: 장단이란 무엇인가: 세마치와 굿거리",
    "st": "idle"
   },
   "check": {
    "total": 33,
-   "today": 7,
+   "today": 0,
    "unit": "개",
    "now": "최근 출처 4개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 23,
-   "today": 6,
+   "today": 0,
    "unit": "건",
    "now": "최근 참고 2건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
    "total": 42,
-   "today": 12,
+   "today": 0,
    "unit": "장",
    "now": "최근 오방 적황 6장",
    "st": "idle"
