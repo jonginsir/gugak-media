@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:15",
+ "generated": "2026-11-29T23:19",
  "next_draft": "11/30 (월) 09:00",
  "draft_days": [
   "월",
@@ -526,13 +526,6 @@
    "unit": "건",
    "now": "승인 기다리는 초안 3건",
    "st": "wait"
-  },
-  "chief": {
-   "total": 2,
-   "today": 27,
-   "unit": "건",
-   "now": "오늘 점검 27건 · 형 확인 12건 · 멈춤 3건",
-   "st": "err"
   },
   "arrange": {
    "total": 29,
