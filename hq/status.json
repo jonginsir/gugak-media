@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:07",
+ "generated": "2026-11-30T14:11",
  "next_draft": "12/01 (화) 09:00",
  "draft_days": [
   "월",
@@ -91,9 +91,9 @@
    "id": "20261130-1045-숨비소리-물에들다",
    "title": "숨비소리 · 물에 들다 (1분 릴스)",
    "topic": "숨비소리 · 물에 들다 (1분 릴스)",
-   "state": "partial",
+   "state": "published",
    "created": "2026-11-30T10:41:38",
-   "updated": null,
+   "updated": "2026-11-30T14:11:23",
    "chars": 0,
    "sources": 0,
    "approved": true,
@@ -106,13 +106,13 @@
    },
    "channels": {
     "threads": {
-     "ok": false,
-     "link": null,
+     "ok": true,
+     "link": "https://www.threads.com/@composer.gugak/post/DgWnmljxV28",
      "error": null
     },
     "instagram": {
-     "ok": false,
-     "link": null,
+     "ok": true,
+     "link": "https://www.instagram.com/reel/DgWn0kzPEHR/",
      "error": null
     }
    }
@@ -692,20 +692,20 @@
    "st": "idle"
   },
   "threads": {
-   "total": 6,
-   "today": 0,
+   "total": 7,
+   "today": 1,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.threads.com/@composer.gugak/post/DgSKJYuP-VZ"
+   "link": "https://www.threads.com/@composer.gugak/post/DgWnmljxV28"
   },
   "instagram": {
-   "total": 6,
-   "today": 0,
+   "total": 7,
+   "today": 1,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.instagram.com/reel/DgSKStLSTvu/"
+   "link": "https://www.instagram.com/reel/DgWn0kzPEHR/"
   },
   "naver": {
    "total": 1,
@@ -716,12 +716,12 @@
    "link": "https://blog.naver.com/PostView.naver?blogId=composer_gugak&Redirect=View&logNo=224493584590&categoryNo=1&isAfterWrite=true&isMrblogPost=false&isHappyBeanLeverage=true&contentLength=10865"
   },
   "sns": {
-   "total": 12,
-   "today": 0,
+   "total": 14,
+   "today": 2,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.threads.com/@composer.gugak/post/DgSKJYuP-VZ"
+   "link": "https://www.threads.com/@composer.gugak/post/DgWnmljxV28"
   }
  }
 }
