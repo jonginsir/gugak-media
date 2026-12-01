@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:12",
+ "generated": "2026-12-02T01:16",
  "next_draft": "12/02 (수) 09:00",
  "draft_days": [
   "월",
@@ -11,13 +11,13 @@
   "일"
  ],
  "topics": [
-  "정간보 읽는 법",
   "가야금 12현과 25현의 차이",
   "지역마다 다른 아리랑",
   "해금은 왜 두 줄일까",
-  "종묘제례악 이야기"
+  "종묘제례악 이야기",
+  "국악기 분류법 팔음"
  ],
- "topics_left": 6,
+ "topics_left": 5,
  "counts": {
   "published": 10,
   "week": 4,
@@ -27,6 +27,66 @@
   "chars": 1399
  },
  "posts": [
+  {
+   "id": "20261202-0110-정간보-읽는-법",
+   "title": "정간보 읽는 법, 세종이 만든 박자 지도",
+   "topic": "정간보 읽는 법",
+   "state": "rejected",
+   "created": "2026-12-02T01:10:27",
+   "updated": null,
+   "chars": 1413,
+   "sources": 3,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "한지와 먹",
+    "refs": 2,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261202-0101-정간보-읽는-법",
+   "title": "정간보, 칸 하나가 박 하나예요",
+   "topic": "정간보 읽는 법",
+   "state": "rejected",
+   "created": "2026-12-02T01:01:54",
+   "updated": null,
+   "chars": 1084,
+   "sources": 3,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "한지와 먹",
+    "refs": 3,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261201-2110-광야의말",
    "title": "광야의 말 · 국악 클럽 비트 (1분 릴스)",
@@ -666,38 +726,38 @@
  ],
  "roles": {
   "plan": {
-   "total": 21,
-   "today": 0,
+   "total": 23,
+   "today": 2,
    "unit": "건",
-   "now": "다음 주제: 정간보 읽는 법",
+   "now": "다음 주제: 가야금 12현과 25현의 차이",
    "st": "idle"
   },
   "draft": {
-   "total": 12542,
-   "today": 0,
+   "total": 15039,
+   "today": 2497,
    "unit": "자",
-   "now": "최근: 광야의 말 · 국악 클럽 비트 (1분 릴스)",
+   "now": "최근: 정간보 읽는 법, 세종이 만든 박자 지도",
    "st": "idle"
   },
   "check": {
-   "total": 41,
-   "today": 0,
+   "total": 47,
+   "today": 6,
    "unit": "개",
-   "now": "최근 출처 0개 통과",
+   "now": "최근 출처 3개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 31,
-   "today": 0,
+   "total": 38,
+   "today": 7,
    "unit": "건",
-   "now": "최근 참고 0건",
+   "now": "최근 참고 2건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
-   "total": 54,
-   "today": 0,
+   "total": 66,
+   "today": 12,
    "unit": "장",
-   "now": "기본 카드로 진행",
+   "now": "최근 한지와 먹 6장",
    "st": "idle"
   },
   "approve": {
