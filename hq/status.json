@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:01",
+ "generated": "2026-12-01T21:11",
  "next_draft": "12/02 (수) 09:00",
  "draft_days": [
   "월",
@@ -27,6 +27,36 @@
   "chars": 1399
  },
  "posts": [
+  {
+   "id": "20261201-2110-광야의말",
+   "title": "광야의 말 · 국악 클럽 비트 (1분 릴스)",
+   "topic": "광야의 말 · 국악 클럽 비트 (1분 릴스)",
+   "state": "queued",
+   "created": "2026-12-01T21:09:38",
+   "updated": null,
+   "chars": 0,
+   "sources": 0,
+   "approved": false,
+   "design": {
+    "ok": false,
+    "slides": 0,
+    "palette": null,
+    "refs": 0,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261130-1047-숨비소리-숨비",
    "title": "숨비소리 · 숨비 (1분 릴스)",
@@ -636,8 +666,8 @@
  ],
  "roles": {
   "plan": {
-   "total": 20,
-   "today": 0,
+   "total": 21,
+   "today": 1,
    "unit": "건",
    "now": "다음 주제: 정간보 읽는 법",
    "st": "idle"
@@ -646,7 +676,7 @@
    "total": 12542,
    "today": 0,
    "unit": "자",
-   "now": "최근: 숨비소리 · 숨비 (1분 릴스)",
+   "now": "최근: 광야의 말 · 국악 클럽 비트 (1분 릴스)",
    "st": "idle"
   },
   "check": {
@@ -685,10 +715,10 @@
    "st": "idle"
   },
   "video": {
-   "total": 10,
-   "today": 0,
+   "total": 11,
+   "today": 1,
    "unit": "개",
-   "now": "최근 영상: 숨비소리 · 숨비 (1분 릴스) · 게시 완료",
+   "now": "최근 영상: 광야의 말 · 국악 클럽 비트 (1분 릴스) · 승인 요청 준비",
    "st": "idle"
   },
   "threads": {
