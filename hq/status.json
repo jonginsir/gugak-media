@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:46",
+ "generated": "2026-12-02T00:01",
  "next_draft": "12/02 (수) 09:00",
  "draft_days": [
   "월",
@@ -667,7 +667,7 @@
  "roles": {
   "plan": {
    "total": 21,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 정간보 읽는 법",
    "st": "idle"
@@ -702,7 +702,7 @@
   },
   "approve": {
    "total": 11,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "승인 기다리는 초안 3건",
    "st": "wait"
@@ -716,14 +716,14 @@
   },
   "video": {
    "total": 11,
-   "today": 1,
+   "today": 0,
    "unit": "개",
    "now": "최근 영상: 광야의 말 · 국악 클럽 비트 (1분 릴스) · 게시 완료",
    "st": "idle"
   },
   "threads": {
    "total": 10,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -731,7 +731,7 @@
   },
   "instagram": {
    "total": 10,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -747,7 +747,7 @@
   },
   "sns": {
    "total": 20,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
