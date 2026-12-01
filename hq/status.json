@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:57",
+ "generated": "2026-12-02T01:58",
  "next_draft": "12/02 (수) 09:00",
  "draft_days": [
   "월",
@@ -22,11 +22,71 @@
   "published": 10,
   "week": 4,
   "week_target": 7,
-  "pending": 3,
+  "pending": 5,
   "problems": 0,
   "chars": 1399
  },
  "posts": [
+  {
+   "id": "20261202-0155-캐논",
+   "title": "캐논 · 가야금 5대와 첼로 (3분 릴스)",
+   "topic": "캐논 · 가야금 5대와 첼로 (3분 릴스)",
+   "state": "sent",
+   "created": "2026-12-02T01:55:38",
+   "updated": null,
+   "chars": 0,
+   "sources": 0,
+   "approved": false,
+   "design": {
+    "ok": false,
+    "slides": 0,
+    "palette": null,
+    "refs": 0,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261202-0155-어메이징그레이스",
+   "title": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
+   "topic": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
+   "state": "sent",
+   "created": "2026-12-02T01:55:40",
+   "updated": null,
+   "chars": 0,
+   "sources": 0,
+   "approved": false,
+   "design": {
+    "ok": false,
+    "slides": 0,
+    "palette": null,
+    "refs": 0,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261202-0110-정간보-읽는-법",
    "title": "정간보 읽는 법, 세종이 만든 박자 지도",
@@ -726,8 +786,8 @@
  ],
  "roles": {
   "plan": {
-   "total": 23,
-   "today": 2,
+   "total": 25,
+   "today": 4,
    "unit": "건",
    "now": "다음 주제: 가야금 12현과 25현의 차이",
    "st": "idle"
@@ -736,50 +796,50 @@
    "total": 15039,
    "today": 2497,
    "unit": "자",
-   "now": "최근: 정간보 읽는 법, 세종이 만든 박자 지도",
+   "now": "최근: 캐논 · 가야금 5대와 첼로 (3분 릴스)",
    "st": "idle"
   },
   "check": {
    "total": 47,
    "today": 6,
    "unit": "개",
-   "now": "최근 출처 3개 통과",
+   "now": "최근 출처 0개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 38,
    "today": 7,
    "unit": "건",
-   "now": "최근 참고 2건 · 공공 사진 1장",
+   "now": "최근 참고 0건",
    "st": "idle"
   },
   "design": {
    "total": 66,
    "today": 12,
    "unit": "장",
-   "now": "최근 한지와 먹 6장",
+   "now": "기본 카드로 진행",
    "st": "idle"
   },
   "approve": {
    "total": 11,
    "today": 0,
    "unit": "건",
-   "now": "승인 기다리는 초안 3건",
+   "now": "승인 기다리는 초안 5건",
    "st": "wait"
   },
   "arrange": {
    "total": 29,
    "today": 0,
    "unit": "개",
-   "now": "최근 편곡: 왕벌의 비행 · 휘모리 150bpm · 양금 선율 · 거문고·아쟁 베이 (작곡가 확인 전 초안)",
+   "now": "최근 편곡: 바람 · 25현가야금 독주 (작곡가 확인 전 초안)",
    "st": "idle"
   },
   "video": {
-   "total": 11,
-   "today": 0,
+   "total": 13,
+   "today": 2,
    "unit": "개",
-   "now": "최근 영상: 광야의 말 · 국악 클럽 비트 (1분 릴스) · 게시 완료",
-   "st": "idle"
+   "now": "최근 영상: 캐논 · 가야금 5대와 첼로 (3분 릴스) · 승인 대기",
+   "st": "wait"
   },
   "threads": {
    "total": 10,
