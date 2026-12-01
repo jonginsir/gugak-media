@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:18",
+ "generated": "2026-12-01T22:22",
  "next_draft": "12/02 (수) 09:00",
  "draft_days": [
   "월",
@@ -31,9 +31,9 @@
    "id": "20261201-2110-광야의말",
    "title": "광야의 말 · 국악 클럽 비트 (1분 릴스)",
    "topic": "광야의 말 · 국악 클럽 비트 (1분 릴스)",
-   "state": "partial",
+   "state": "published",
    "created": "2026-12-01T21:09:38",
-   "updated": null,
+   "updated": "2026-12-01T22:22:08",
    "chars": 0,
    "sources": 0,
    "approved": true,
@@ -46,13 +46,13 @@
    },
    "channels": {
     "threads": {
-     "ok": false,
-     "link": null,
+     "ok": true,
+     "link": "https://www.threads.com/@composer.gugak/post/DgaEqIMKmQj",
      "error": null
     },
     "instagram": {
-     "ok": false,
-     "link": null,
+     "ok": true,
+     "link": "https://www.instagram.com/reel/DgaExtRhg8S/",
      "error": null
     }
    }
@@ -718,24 +718,24 @@
    "total": 11,
    "today": 1,
    "unit": "개",
-   "now": "최근 영상: 광야의 말 · 국악 클럽 비트 (1분 릴스) · 일부 게시",
+   "now": "최근 영상: 광야의 말 · 국악 클럽 비트 (1분 릴스) · 게시 완료",
    "st": "idle"
   },
   "threads": {
-   "total": 9,
-   "today": 0,
+   "total": 10,
+   "today": 1,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.threads.com/@composer.gugak/post/DgWoscABYQn"
+   "link": "https://www.threads.com/@composer.gugak/post/DgaEqIMKmQj"
   },
   "instagram": {
-   "total": 9,
-   "today": 0,
+   "total": 10,
+   "today": 1,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.instagram.com/reel/DgWo1dXzFPi/"
+   "link": "https://www.instagram.com/reel/DgaExtRhg8S/"
   },
   "naver": {
    "total": 1,
@@ -746,12 +746,12 @@
    "link": "https://blog.naver.com/PostView.naver?blogId=composer_gugak&Redirect=View&logNo=224493584590&categoryNo=1&isAfterWrite=true&isMrblogPost=false&isHappyBeanLeverage=true&contentLength=10865"
   },
   "sns": {
-   "total": 18,
-   "today": 0,
+   "total": 20,
+   "today": 2,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.threads.com/@composer.gugak/post/DgWoscABYQn"
+   "link": "https://www.threads.com/@composer.gugak/post/DgaEqIMKmQj"
   }
  }
 }
