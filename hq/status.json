@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:45",
+ "generated": "2026-12-03T06:59",
  "next_draft": "12/03 (목) 09:00",
  "draft_days": [
   "월",
@@ -27,6 +27,66 @@
   "chars": 1399
  },
  "posts": [
+  {
+   "id": "20261203-0658-국악-소식",
+   "title": "국악 소식 12.03 (종류별(참가 → 관람))",
+   "topic": "국악 소식",
+   "state": "rejected",
+   "created": "2026-12-03T06:58:46",
+   "updated": null,
+   "chars": 935,
+   "sources": 6,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "쪽빛 밤",
+    "refs": 2,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261203-0657-국악-소식",
+   "title": "국악 소식 12.03 (마감 임박순)",
+   "topic": "국악 소식",
+   "state": "rejected",
+   "created": "2026-12-03T06:57:23",
+   "updated": null,
+   "chars": 935,
+   "sources": 6,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "쪽빛 밤",
+    "refs": 2,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261203-0040-어메이징그레이스",
    "title": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
@@ -816,38 +876,38 @@
  ],
  "roles": {
   "plan": {
-   "total": 26,
-   "today": 1,
+   "total": 28,
+   "today": 3,
    "unit": "건",
    "now": "다음 주제: 가야금 12현과 25현의 차이",
    "st": "idle"
   },
   "draft": {
-   "total": 15039,
-   "today": 0,
+   "total": 16909,
+   "today": 1870,
    "unit": "자",
-   "now": "최근: 어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
+   "now": "최근: 국악 소식 12.03 (종류별(참가 → 관람))",
    "st": "idle"
   },
   "check": {
-   "total": 47,
-   "today": 0,
+   "total": 59,
+   "today": 12,
    "unit": "개",
-   "now": "최근 출처 0개 통과",
+   "now": "최근 출처 6개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 38,
-   "today": 0,
+   "total": 42,
+   "today": 4,
    "unit": "건",
-   "now": "최근 참고 0건",
+   "now": "최근 참고 2건",
    "st": "idle"
   },
   "design": {
-   "total": 66,
-   "today": 0,
+   "total": 78,
+   "today": 12,
    "unit": "장",
-   "now": "기본 카드로 진행",
+   "now": "최근 쪽빛 밤 6장",
    "st": "idle"
   },
   "approve": {
