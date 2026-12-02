@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:38",
+ "generated": "2026-12-03T00:39",
  "next_draft": "12/03 (목) 09:00",
  "draft_days": [
   "월",
@@ -22,7 +22,7 @@
   "published": 12,
   "week": 6,
   "week_target": 7,
-  "pending": 3,
+  "pending": 4,
   "problems": 0,
   "chars": 1399
  },
@@ -31,7 +31,7 @@
    "id": "20261203-0040-어메이징그레이스",
    "title": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
    "topic": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
-   "state": "queued",
+   "state": "sent",
    "created": "2026-12-03T00:37:44",
    "updated": null,
    "chars": 0,
@@ -854,7 +854,7 @@
    "total": 13,
    "today": 0,
    "unit": "건",
-   "now": "승인 기다리는 초안 3건",
+   "now": "승인 기다리는 초안 4건",
    "st": "wait"
   },
   "arrange": {
@@ -868,8 +868,8 @@
    "total": 14,
    "today": 1,
    "unit": "개",
-   "now": "최근 영상: 어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스) · 승인 요청 준비",
-   "st": "idle"
+   "now": "최근 영상: 어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스) · 승인 대기",
+   "st": "wait"
   },
   "threads": {
    "total": 12,
