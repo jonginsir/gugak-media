@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:45",
+ "generated": "2026-12-03T00:01",
  "next_draft": "12/03 (목) 09:00",
  "draft_days": [
   "월",
@@ -787,42 +787,42 @@
  "roles": {
   "plan": {
    "total": 25,
-   "today": 4,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 가야금 12현과 25현의 차이",
    "st": "idle"
   },
   "draft": {
    "total": 15039,
-   "today": 2497,
+   "today": 0,
    "unit": "자",
    "now": "최근: 캐논 · 가야금 5대와 첼로 (3분 릴스)",
    "st": "idle"
   },
   "check": {
    "total": 47,
-   "today": 6,
+   "today": 0,
    "unit": "개",
    "now": "최근 출처 0개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 38,
-   "today": 7,
+   "today": 0,
    "unit": "건",
    "now": "최근 참고 0건",
    "st": "idle"
   },
   "design": {
    "total": 66,
-   "today": 12,
+   "today": 0,
    "unit": "장",
    "now": "기본 카드로 진행",
    "st": "idle"
   },
   "approve": {
    "total": 13,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "승인 기다리는 초안 3건",
    "st": "wait"
@@ -836,14 +836,14 @@
   },
   "video": {
    "total": 13,
-   "today": 2,
+   "today": 0,
    "unit": "개",
    "now": "최근 영상: 캐논 · 가야금 5대와 첼로 (3분 릴스) · 게시 완료",
    "st": "idle"
   },
   "threads": {
    "total": 12,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -851,7 +851,7 @@
   },
   "instagram": {
    "total": 12,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -867,7 +867,7 @@
   },
   "sns": {
    "total": 24,
-   "today": 4,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
