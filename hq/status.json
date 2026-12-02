@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:30",
+ "generated": "2026-12-03T00:38",
  "next_draft": "12/03 (목) 09:00",
  "draft_days": [
   "월",
@@ -27,6 +27,36 @@
   "chars": 1399
  },
  "posts": [
+  {
+   "id": "20261203-0040-어메이징그레이스",
+   "title": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
+   "topic": "어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
+   "state": "queued",
+   "created": "2026-12-03T00:37:44",
+   "updated": null,
+   "chars": 0,
+   "sources": 0,
+   "approved": false,
+   "design": {
+    "ok": false,
+    "slides": 0,
+    "palette": null,
+    "refs": 0,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261202-0155-캐논",
    "title": "캐논 · 가야금 5대와 첼로 (3분 릴스)",
@@ -786,8 +816,8 @@
  ],
  "roles": {
   "plan": {
-   "total": 25,
-   "today": 0,
+   "total": 26,
+   "today": 1,
    "unit": "건",
    "now": "다음 주제: 가야금 12현과 25현의 차이",
    "st": "idle"
@@ -796,7 +826,7 @@
    "total": 15039,
    "today": 0,
    "unit": "자",
-   "now": "최근: 캐논 · 가야금 5대와 첼로 (3분 릴스)",
+   "now": "최근: 어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스)",
    "st": "idle"
   },
   "check": {
@@ -835,10 +865,10 @@
    "st": "idle"
   },
   "video": {
-   "total": 13,
-   "today": 0,
+   "total": 14,
+   "today": 1,
    "unit": "개",
-   "now": "최근 영상: 캐논 · 가야금 5대와 첼로 (3분 릴스) · 게시 완료",
+   "now": "최근 영상: 어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스) · 승인 요청 준비",
    "st": "idle"
   },
   "threads": {
