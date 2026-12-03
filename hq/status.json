@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T23:45",
+ "generated": "2026-12-04T00:01",
  "next_draft": "12/04 (금) 09:00",
  "draft_days": [
   "월",
@@ -877,42 +877,42 @@
  "roles": {
   "plan": {
    "total": 28,
-   "today": 3,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 가야금 12현과 25현의 차이",
    "st": "idle"
   },
   "draft": {
    "total": 16909,
-   "today": 1870,
+   "today": 0,
    "unit": "자",
    "now": "최근: 국악 소식 12.03 (종류별(참가 → 관람))",
    "st": "idle"
   },
   "check": {
    "total": 59,
-   "today": 12,
+   "today": 0,
    "unit": "개",
    "now": "최근 출처 6개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 42,
-   "today": 4,
+   "today": 0,
    "unit": "건",
    "now": "최근 참고 2건",
    "st": "idle"
   },
   "design": {
    "total": 78,
-   "today": 12,
+   "today": 0,
    "unit": "장",
    "now": "최근 쪽빛 밤 6장",
    "st": "idle"
   },
   "approve": {
    "total": 14,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "승인 기다리는 초안 3건",
    "st": "wait"
@@ -926,14 +926,14 @@
   },
   "video": {
    "total": 14,
-   "today": 1,
+   "today": 0,
    "unit": "개",
    "now": "최근 영상: 어메이징 그레이스 · 대금·가야금·아쟁 (2분 릴스) · 게시 완료",
    "st": "idle"
   },
   "threads": {
    "total": 13,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -941,7 +941,7 @@
   },
   "instagram": {
    "total": 13,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -957,7 +957,7 @@
   },
   "sns": {
    "total": 26,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
