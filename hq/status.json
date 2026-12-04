@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:45",
+ "generated": "2026-12-04T12:11",
  "next_draft": "12/05 (토) 09:00",
  "draft_days": [
   "월",
@@ -18,12 +18,12 @@
  ],
  "topics_left": 4,
  "counts": {
-  "published": 13,
-  "week": 7,
+  "published": 14,
+  "week": 8,
   "week_target": 7,
-  "pending": 4,
+  "pending": 3,
   "problems": 0,
-  "chars": 1399
+  "chars": 2662
  },
  "posts": [
   {
@@ -60,12 +60,12 @@
    "id": "20261204-1004-가야금-12현과-25현의-차이",
    "title": "가야금, 12현과 25현은 달라요",
    "topic": "가야금 12현과 25현의 차이",
-   "state": "sent",
+   "state": "published",
    "created": "2026-12-04T10:04:16",
-   "updated": null,
+   "updated": "2026-12-04T12:11:47",
    "chars": 1263,
    "sources": 5,
-   "approved": false,
+   "approved": true,
    "design": {
     "ok": true,
     "slides": 6,
@@ -75,14 +75,20 @@
    },
    "channels": {
     "threads": {
-     "ok": false,
-     "link": null,
+     "ok": true,
+     "link": "https://www.threads.com/@composer.gugak/post/DggsWxPkXjB",
      "error": null
     },
     "instagram": {
+     "ok": true,
+     "link": "https://www.instagram.com/p/DggtYvqDXeH/",
+     "error": null
+    },
+    "naver": {
      "ok": false,
      "link": null,
-     "error": null
+     "error": null,
+     "waiting": true
     }
    }
   },
@@ -970,10 +976,10 @@
    "st": "idle"
   },
   "approve": {
-   "total": 14,
-   "today": 0,
+   "total": 15,
+   "today": 1,
    "unit": "건",
-   "now": "승인 기다리는 초안 4건",
+   "now": "승인 기다리는 초안 3건",
    "st": "wait"
   },
   "arrange": {
@@ -991,36 +997,36 @@
    "st": "idle"
   },
   "threads": {
-   "total": 13,
-   "today": 0,
+   "total": 14,
+   "today": 1,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.threads.com/@composer.gugak/post/DgetbL5splS"
+   "link": "https://www.threads.com/@composer.gugak/post/DggsWxPkXjB"
   },
   "instagram": {
-   "total": 13,
-   "today": 0,
+   "total": 14,
+   "today": 1,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.instagram.com/reel/DgetjxOiGZk/"
+   "link": "https://www.instagram.com/p/DggtYvqDXeH/"
   },
   "naver": {
    "total": 1,
    "today": 0,
    "unit": "건",
-   "now": "최근 게시 완료",
-   "st": "idle",
+   "now": "PC 대기 1건",
+   "st": "wait",
    "link": "https://blog.naver.com/PostView.naver?blogId=composer_gugak&Redirect=View&logNo=224493584590&categoryNo=1&isAfterWrite=true&isMrblogPost=false&isHappyBeanLeverage=true&contentLength=10865"
   },
   "sns": {
-   "total": 26,
-   "today": 0,
+   "total": 28,
+   "today": 2,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
-   "link": "https://www.threads.com/@composer.gugak/post/DgetbL5splS"
+   "link": "https://www.threads.com/@composer.gugak/post/DggsWxPkXjB"
   }
  }
 }
