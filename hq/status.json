@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:46",
+ "generated": "2026-12-04T10:12",
  "next_draft": "12/05 (토) 09:00",
  "draft_days": [
   "월",
@@ -11,22 +11,81 @@
   "일"
  ],
  "topics": [
-  "가야금 12현과 25현의 차이",
   "지역마다 다른 아리랑",
   "해금은 왜 두 줄일까",
   "종묘제례악 이야기",
   "국악기 분류법 팔음"
  ],
- "topics_left": 5,
+ "topics_left": 4,
  "counts": {
   "published": 13,
   "week": 7,
   "week_target": 7,
-  "pending": 3,
+  "pending": 4,
   "problems": 0,
   "chars": 1399
  },
  "posts": [
+  {
+   "id": "20261204-1011-가야금-12현과-25현의-차이",
+   "title": "가야금, 12현과 25현은 달라요",
+   "topic": "가야금 12현과 25현의 차이",
+   "state": "rejected",
+   "created": "2026-12-04T10:11:08",
+   "updated": null,
+   "chars": 1443,
+   "sources": 4,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "한지와 먹",
+    "refs": 3,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261204-1004-가야금-12현과-25현의-차이",
+   "title": "가야금, 12현과 25현은 달라요",
+   "topic": "가야금 12현과 25현의 차이",
+   "state": "sent",
+   "created": "2026-12-04T10:04:16",
+   "updated": null,
+   "chars": 1263,
+   "sources": 5,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "한지와 먹",
+    "refs": 4,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261203-0658-국악-소식",
    "title": "국악 소식 12.03 (종류별(참가 → 관람))",
@@ -876,45 +935,45 @@
  ],
  "roles": {
   "plan": {
-   "total": 28,
-   "today": 0,
+   "total": 30,
+   "today": 2,
    "unit": "건",
-   "now": "다음 주제: 가야금 12현과 25현의 차이",
+   "now": "다음 주제: 지역마다 다른 아리랑",
    "st": "idle"
   },
   "draft": {
-   "total": 16909,
-   "today": 0,
+   "total": 19615,
+   "today": 2706,
    "unit": "자",
-   "now": "최근: 국악 소식 12.03 (종류별(참가 → 관람))",
+   "now": "최근: 가야금, 12현과 25현은 달라요",
    "st": "idle"
   },
   "check": {
-   "total": 59,
-   "today": 0,
+   "total": 68,
+   "today": 9,
    "unit": "개",
-   "now": "최근 출처 6개 통과",
+   "now": "최근 출처 4개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 42,
-   "today": 0,
+   "total": 51,
+   "today": 9,
    "unit": "건",
-   "now": "최근 참고 2건",
+   "now": "최근 참고 3건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
-   "total": 78,
-   "today": 0,
+   "total": 90,
+   "today": 12,
    "unit": "장",
-   "now": "최근 쪽빛 밤 6장",
+   "now": "최근 한지와 먹 6장",
    "st": "idle"
   },
   "approve": {
    "total": 14,
    "today": 0,
    "unit": "건",
-   "now": "승인 기다리는 초안 3건",
+   "now": "승인 기다리는 초안 4건",
    "st": "wait"
   },
   "arrange": {
