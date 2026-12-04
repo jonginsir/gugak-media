@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:45",
+ "generated": "2026-12-05T00:01",
  "next_draft": "12/05 (토) 09:00",
  "draft_days": [
   "월",
@@ -942,42 +942,42 @@
  "roles": {
   "plan": {
    "total": 30,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 지역마다 다른 아리랑",
    "st": "idle"
   },
   "draft": {
    "total": 19615,
-   "today": 2706,
+   "today": 0,
    "unit": "자",
    "now": "최근: 가야금, 12현과 25현은 달라요",
    "st": "idle"
   },
   "check": {
    "total": 68,
-   "today": 9,
+   "today": 0,
    "unit": "개",
    "now": "최근 출처 4개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 51,
-   "today": 9,
+   "today": 0,
    "unit": "건",
    "now": "최근 참고 3건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
    "total": 90,
-   "today": 12,
+   "today": 0,
    "unit": "장",
    "now": "최근 한지와 먹 6장",
    "st": "idle"
   },
   "approve": {
    "total": 15,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "승인 기다리는 초안 3건",
    "st": "wait"
@@ -998,7 +998,7 @@
   },
   "threads": {
    "total": 14,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -1006,7 +1006,7 @@
   },
   "instagram": {
    "total": 14,
-   "today": 1,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
@@ -1022,7 +1022,7 @@
   },
   "sns": {
    "total": 28,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "최근 게시 완료",
    "st": "idle",
