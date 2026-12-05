@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T09:22",
+ "generated": "2026-12-05T09:30",
  "next_draft": "12/06 (일) 09:00",
  "draft_days": [
   "월",
@@ -11,12 +11,11 @@
   "일"
  ],
  "topics": [
-  "지역마다 다른 아리랑",
   "해금은 왜 두 줄일까",
   "종묘제례악 이야기",
   "국악기 분류법 팔음"
  ],
- "topics_left": 4,
+ "topics_left": 3,
  "counts": {
   "published": 14,
   "week": 8,
@@ -26,6 +25,66 @@
   "chars": 2662
  },
  "posts": [
+  {
+   "id": "20261205-0920-지역마다-다른-아리랑",
+   "title": "아리랑도 사투리가 있어요",
+   "topic": "지역마다 다른 아리랑",
+   "state": "rejected",
+   "created": "2026-12-05T09:20:21",
+   "updated": null,
+   "chars": 1341,
+   "sources": 6,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "오방 적황",
+    "refs": 3,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261205-0909-지역마다-다른-아리랑",
+   "title": "지역마다 다른 아리랑, 세 가지 얼굴",
+   "topic": "지역마다 다른 아리랑",
+   "state": "rejected",
+   "created": "2026-12-05T09:09:45",
+   "updated": null,
+   "chars": 1163,
+   "sources": 4,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "쪽빛 밤",
+    "refs": 2,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261204-1011-가야금-12현과-25현의-차이",
    "title": "가야금, 12현과 25현은 달라요",
@@ -871,108 +930,42 @@
      "error": null
     }
    }
-  },
-  {
-   "id": "20261126-2201-자진모리-장단은-왜-신이-날까",
-   "title": "자진모리 장단, 왜 들으면 신이 날까",
-   "topic": "자진모리 장단은 왜 신이 날까",
-   "state": "sent",
-   "created": "2026-11-26T22:01:39",
-   "updated": null,
-   "chars": 1228,
-   "sources": 3,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "오방 적황",
-    "refs": 2,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
-  {
-   "id": "20261126-1957-가야금-산조는-어떻게-생겨났나",
-   "title": "가야금 산조, 어떻게 생겨났을까요",
-   "topic": "가야금 산조는 어떻게 생겨났나",
-   "state": "published",
-   "created": "2026-11-26T19:57:29",
-   "updated": "2026-11-26T20:01:53",
-   "chars": 1399,
-   "sources": 3,
-   "approved": true,
-   "design": {
-    "ok": false,
-    "slides": 0,
-    "palette": null,
-    "refs": 0,
-    "photo": false
-   },
-   "channels": {
-    "threads": {
-     "ok": true,
-     "link": "https://www.threads.com/@composer.gugak/post/DgM8sOlkUw_",
-     "error": null
-    },
-    "instagram": {
-     "ok": true,
-     "link": "https://www.instagram.com/p/DgM80yzDZMr/",
-     "error": null
-    },
-    "naver": {
-     "ok": true,
-     "link": "https://blog.naver.com/PostView.naver?blogId=composer_gugak&Redirect=View&logNo=224493584590&categoryNo=1&isAfterWrite=true&isMrblogPost=false&isHappyBeanLeverage=true&contentLength=10865",
-     "error": null,
-     "waiting": false
-    }
-   }
   }
  ],
  "roles": {
   "plan": {
-   "total": 30,
-   "today": 0,
+   "total": 32,
+   "today": 2,
    "unit": "건",
-   "now": "다음 주제: 지역마다 다른 아리랑",
+   "now": "다음 주제: 해금은 왜 두 줄일까",
    "st": "idle"
   },
   "draft": {
-   "total": 19615,
-   "today": 0,
+   "total": 22119,
+   "today": 2504,
    "unit": "자",
-   "now": "최근: 가야금, 12현과 25현은 달라요",
+   "now": "최근: 아리랑도 사투리가 있어요",
    "st": "idle"
   },
   "check": {
-   "total": 68,
-   "today": 0,
+   "total": 78,
+   "today": 10,
    "unit": "개",
-   "now": "최근 출처 4개 통과",
+   "now": "최근 출처 6개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 51,
-   "today": 0,
+   "total": 58,
+   "today": 7,
    "unit": "건",
    "now": "최근 참고 3건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
-   "total": 90,
-   "today": 0,
+   "total": 102,
+   "today": 12,
    "unit": "장",
-   "now": "최근 한지와 먹 6장",
+   "now": "최근 오방 적황 6장",
    "st": "idle"
   },
   "approve": {
