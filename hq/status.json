@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:16",
+ "generated": "2026-12-06T09:17",
  "next_draft": "12/07 (월) 09:00",
  "draft_days": [
   "월",
@@ -11,10 +11,11 @@
   "일"
  ],
  "topics": [
+  "해금은 왜 두 줄일까",
   "종묘제례악 이야기",
   "국악기 분류법 팔음"
  ],
- "topics_left": 2,
+ "topics_left": 3,
  "counts": {
   "published": 14,
   "week": 8,
@@ -24,66 +25,6 @@
   "chars": 2662
  },
  "posts": [
-  {
-   "id": "20261206-0915-해금은-왜-두-줄일까",
-   "title": "해금 줄이 딱 두 개인 이유",
-   "topic": "해금은 왜 두 줄일까",
-   "state": "rejected",
-   "created": "2026-12-06T09:15:15",
-   "updated": null,
-   "chars": 1038,
-   "sources": 2,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "한지와 먹",
-    "refs": 2,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
-  {
-   "id": "20261206-0906-해금은-왜-두-줄일까",
-   "title": "해금은 왜 두 줄일까",
-   "topic": "해금은 왜 두 줄일까",
-   "state": "rejected",
-   "created": "2026-12-06T09:06:53",
-   "updated": null,
-   "chars": 1078,
-   "sources": 2,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "한지와 먹",
-    "refs": 3,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
   {
    "id": "20261205-0920-지역마다-다른-아리랑",
    "title": "아리랑도 사투리가 있어요",
@@ -929,42 +870,102 @@
      "error": null
     }
    }
+  },
+  {
+   "id": "20261127-1017-대금-소리는-왜-떨리듯-울릴까",
+   "title": "대금 소리가 떨리는 진짜 이유",
+   "topic": "대금 소리는 왜 떨리듯 울릴까",
+   "state": "sent",
+   "created": "2026-11-27T10:17:16",
+   "updated": null,
+   "chars": 1336,
+   "sources": 4,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "한지와 먹",
+    "refs": 3,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261126-2311-거문고는-왜-선비의-악기였을까",
+   "title": "거문고, 왜 선비의 악기였을까",
+   "topic": "거문고는 왜 선비의 악기였을까",
+   "state": "sent",
+   "created": "2026-11-26T23:11:26",
+   "updated": null,
+   "chars": 1411,
+   "sources": 4,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "한지와 먹",
+    "refs": 3,
+    "photo": true
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
   }
  ],
  "roles": {
   "plan": {
-   "total": 34,
-   "today": 2,
+   "total": 32,
+   "today": 0,
    "unit": "건",
-   "now": "다음 주제: 종묘제례악 이야기",
+   "now": "다음 주제: 해금은 왜 두 줄일까",
    "st": "idle"
   },
   "draft": {
-   "total": 24235,
-   "today": 2116,
+   "total": 22119,
+   "today": 0,
    "unit": "자",
-   "now": "최근: 해금 줄이 딱 두 개인 이유",
+   "now": "최근: 아리랑도 사투리가 있어요",
    "st": "idle"
   },
   "check": {
-   "total": 82,
-   "today": 4,
+   "total": 78,
+   "today": 0,
    "unit": "개",
-   "now": "최근 출처 2개 통과",
+   "now": "최근 출처 6개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 65,
-   "today": 7,
+   "total": 58,
+   "today": 0,
    "unit": "건",
-   "now": "최근 참고 2건 · 공공 사진 1장",
+   "now": "최근 참고 3건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
-   "total": 114,
-   "today": 12,
+   "total": 102,
+   "today": 0,
    "unit": "장",
-   "now": "최근 한지와 먹 6장",
+   "now": "최근 오방 적황 6장",
    "st": "idle"
   },
   "approve": {
