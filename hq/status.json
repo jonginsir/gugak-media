@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:01",
+ "generated": "2026-12-06T17:14",
  "next_draft": "12/07 (월) 09:00",
  "draft_days": [
   "월",
@@ -24,6 +24,66 @@
   "chars": 2662
  },
  "posts": [
+  {
+   "id": "20261206-1713-국악-소식",
+   "title": "국악 소식 12.06 (종류별(참가 → 관람))",
+   "topic": "국악 소식",
+   "state": "rejected",
+   "created": "2026-12-06T17:13:48",
+   "updated": null,
+   "chars": 1189,
+   "sources": 7,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "쪽빛 밤",
+    "refs": 2,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261206-1712-국악-소식",
+   "title": "국악 소식 12.06 (마감 임박순)",
+   "topic": "국악 소식",
+   "state": "rejected",
+   "created": "2026-12-06T17:12:44",
+   "updated": null,
+   "chars": 1189,
+   "sources": 7,
+   "approved": false,
+   "design": {
+    "ok": true,
+    "slides": 6,
+    "palette": "쪽빛 밤",
+    "refs": 2,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": false,
+     "link": null,
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
+  },
   {
    "id": "20261206-0915-해금은-왜-두-줄일까",
    "title": "해금 줄이 딱 두 개인 이유",
@@ -869,102 +929,42 @@
      "error": null
     }
    }
-  },
-  {
-   "id": "20261128-1130-좀비추격-RUN",
-   "title": "RUN · 국악기로 그린 좀비 추격 (1분 릴스)",
-   "topic": "RUN · 국악기로 그린 좀비 추격 (1분 릴스)",
-   "state": "skipped",
-   "created": "2026-11-28T11:30:47",
-   "updated": "2026-11-28T11:50:48",
-   "chars": 0,
-   "sources": 0,
-   "approved": true,
-   "design": {
-    "ok": false,
-    "slides": 0,
-    "palette": null,
-    "refs": 0,
-    "photo": false
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": "이미지 주소가 열리지 않음(Pages 반영 지연?): https://jonginsir.github.io/gugak-media/cards/20261128-a4859f5f5b/reel.mp4"
-    },
-    "instagram": {
-     "ok": true,
-     "link": "https://www.instagram.com/reel/DgROJnuCR3w/",
-     "error": null
-    }
-   }
-  },
-  {
-   "id": "20261128-0200-숨비소리-릴스-숨",
-   "title": "숨비소리 · 숨 (1분 릴스)",
-   "topic": "숨비소리 · 숨 (1분 릴스)",
-   "state": "published",
-   "created": "2026-11-28T01:30:25",
-   "updated": "2026-11-28T09:14:38",
-   "chars": 0,
-   "sources": 0,
-   "approved": true,
-   "design": {
-    "ok": false,
-    "slides": 0,
-    "palette": null,
-    "refs": 0,
-    "photo": false
-   },
-   "channels": {
-    "threads": {
-     "ok": true,
-     "link": "https://www.threads.com/@composer.gugak/post/DgQ8T3tBkAv",
-     "error": null
-    },
-    "instagram": {
-     "ok": true,
-     "link": "https://www.instagram.com/reel/DgQMmNruMIz/",
-     "error": null
-    }
-   }
   }
  ],
  "roles": {
   "plan": {
-   "total": 34,
-   "today": 2,
+   "total": 36,
+   "today": 4,
    "unit": "건",
    "now": "다음 주제: 종묘제례악 이야기",
    "st": "idle"
   },
   "draft": {
-   "total": 24235,
-   "today": 2116,
+   "total": 26613,
+   "today": 4494,
    "unit": "자",
-   "now": "최근: 해금 줄이 딱 두 개인 이유",
+   "now": "최근: 국악 소식 12.06 (종류별(참가 → 관람))",
    "st": "idle"
   },
   "check": {
-   "total": 82,
-   "today": 4,
+   "total": 96,
+   "today": 18,
    "unit": "개",
-   "now": "최근 출처 2개 통과",
+   "now": "최근 출처 7개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 65,
-   "today": 7,
+   "total": 69,
+   "today": 11,
    "unit": "건",
-   "now": "최근 참고 2건 · 공공 사진 1장",
+   "now": "최근 참고 2건",
    "st": "idle"
   },
   "design": {
-   "total": 114,
-   "today": 12,
+   "total": 126,
+   "today": 24,
    "unit": "장",
-   "now": "최근 한지와 먹 6장",
+   "now": "최근 쪽빛 밤 6장",
    "st": "idle"
   },
   "approve": {
