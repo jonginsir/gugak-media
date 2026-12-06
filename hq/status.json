@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:45",
+ "generated": "2026-12-07T00:00",
  "next_draft": "12/07 (월) 09:00",
  "draft_days": [
   "월",
@@ -17,7 +17,7 @@
  "topics_left": 2,
  "counts": {
   "published": 14,
-  "week": 8,
+  "week": 0,
   "week_target": 7,
   "pending": 3,
   "problems": 0,
@@ -934,35 +934,35 @@
  "roles": {
   "plan": {
    "total": 36,
-   "today": 4,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 종묘제례악 이야기",
    "st": "idle"
   },
   "draft": {
    "total": 26613,
-   "today": 4494,
+   "today": 0,
    "unit": "자",
    "now": "최근: 국악 소식 12.06 (종류별(참가 → 관람))",
    "st": "idle"
   },
   "check": {
    "total": 96,
-   "today": 18,
+   "today": 0,
    "unit": "개",
    "now": "최근 출처 7개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 69,
-   "today": 11,
+   "today": 0,
    "unit": "건",
    "now": "최근 참고 2건",
    "st": "idle"
   },
   "design": {
    "total": 126,
-   "today": 24,
+   "today": 0,
    "unit": "장",
    "now": "최근 쪽빛 밤 6장",
    "st": "idle"
