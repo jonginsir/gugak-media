@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:22",
+ "generated": "2026-12-07T09:23",
  "next_draft": "12/08 (화) 09:00",
  "draft_days": [
   "월",
@@ -11,9 +11,10 @@
   "일"
  ],
  "topics": [
+  "종묘제례악 이야기",
   "국악기 분류법 팔음"
  ],
- "topics_left": 1,
+ "topics_left": 2,
  "counts": {
   "published": 14,
   "week": 0,
@@ -23,66 +24,6 @@
   "chars": 2662
  },
  "posts": [
-  {
-   "id": "20261207-0921-종묘제례악-이야기",
-   "title": "세종이 짓고 세조가 쓴 제사 음악",
-   "topic": "종묘제례악 이야기",
-   "state": "rejected",
-   "created": "2026-12-07T09:21:26",
-   "updated": null,
-   "chars": 1299,
-   "sources": 2,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "한지와 먹",
-    "refs": 3,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
-  {
-   "id": "20261207-0910-종묘제례악-이야기",
-   "title": "세종이 짓고 세조가 쓴 제사 음악",
-   "topic": "종묘제례악 이야기",
-   "state": "rejected",
-   "created": "2026-12-07T09:10:04",
-   "updated": null,
-   "chars": 1271,
-   "sources": 2,
-   "approved": false,
-   "design": {
-    "ok": true,
-    "slides": 6,
-    "palette": "한지와 먹",
-    "refs": 3,
-    "photo": true
-   },
-   "channels": {
-    "threads": {
-     "ok": false,
-     "link": null,
-     "error": null
-    },
-    "instagram": {
-     "ok": false,
-     "link": null,
-     "error": null
-    }
-   }
-  },
   {
    "id": "20261206-1713-국악-소식",
    "title": "국악 소식 12.06 (종류별(참가 → 관람))",
@@ -928,42 +869,102 @@
      "error": null
     }
    }
+  },
+  {
+   "id": "20261128-1420-신명",
+   "title": "신명 · 현과 북의 그루브 (1분 릴스)",
+   "topic": "신명 · 현과 북의 그루브 (1분 릴스)",
+   "state": "published",
+   "created": "2026-11-28T14:20:05",
+   "updated": "2026-11-28T17:58:12",
+   "chars": 0,
+   "sources": 0,
+   "approved": true,
+   "design": {
+    "ok": false,
+    "slides": 0,
+    "palette": null,
+    "refs": 0,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": true,
+     "link": "https://www.threads.com/@composer.gugak/post/DgR4IQBBlwL",
+     "error": null
+    },
+    "instagram": {
+     "ok": true,
+     "link": "https://www.instagram.com/reel/DgR4MPwNU8H/",
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "20261128-1210-좀비추격-RUN-v2",
+   "title": "RUN · 국악기로 그린 좀비 추격 (수정본)",
+   "topic": "RUN · 국악기로 그린 좀비 추격 (수정본)",
+   "state": "published",
+   "created": "2026-11-28T12:38:59",
+   "updated": "2026-11-28T22:16:44",
+   "chars": 0,
+   "sources": 0,
+   "approved": true,
+   "design": {
+    "ok": false,
+    "slides": 0,
+    "palette": null,
+    "refs": 0,
+    "photo": false
+   },
+   "channels": {
+    "threads": {
+     "ok": true,
+     "link": "https://www.threads.com/@composer.gugak/post/DgSVxs8OJ3V",
+     "error": null
+    },
+    "instagram": {
+     "ok": false,
+     "link": null,
+     "error": null
+    }
+   }
   }
  ],
  "roles": {
   "plan": {
-   "total": 38,
-   "today": 2,
+   "total": 36,
+   "today": 0,
    "unit": "건",
-   "now": "다음 주제: 국악기 분류법 팔음",
+   "now": "다음 주제: 종묘제례악 이야기",
    "st": "idle"
   },
   "draft": {
-   "total": 29183,
-   "today": 2570,
+   "total": 26613,
+   "today": 0,
    "unit": "자",
-   "now": "최근: 세종이 짓고 세조가 쓴 제사 음악",
+   "now": "최근: 국악 소식 12.06 (종류별(참가 → 관람))",
    "st": "idle"
   },
   "check": {
-   "total": 100,
-   "today": 4,
+   "total": 96,
+   "today": 0,
    "unit": "개",
-   "now": "최근 출처 2개 통과",
+   "now": "최근 출처 7개 통과",
    "st": "idle"
   },
   "refs": {
-   "total": 77,
-   "today": 8,
+   "total": 69,
+   "today": 0,
    "unit": "건",
-   "now": "최근 참고 3건 · 공공 사진 1장",
+   "now": "최근 참고 2건",
    "st": "idle"
   },
   "design": {
-   "total": 138,
-   "today": 12,
+   "total": 126,
+   "today": 0,
    "unit": "장",
-   "now": "최근 한지와 먹 6장",
+   "now": "최근 쪽빛 밤 6장",
    "st": "idle"
   },
   "approve": {
