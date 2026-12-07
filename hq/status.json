@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:45",
+ "generated": "2026-12-08T00:01",
  "next_draft": "12/08 (화) 09:00",
  "draft_days": [
   "월",
@@ -933,35 +933,35 @@
  "roles": {
   "plan": {
    "total": 38,
-   "today": 2,
+   "today": 0,
    "unit": "건",
    "now": "다음 주제: 국악기 분류법 팔음",
    "st": "idle"
   },
   "draft": {
    "total": 29183,
-   "today": 2570,
+   "today": 0,
    "unit": "자",
    "now": "최근: 세종이 짓고 세조가 쓴 제사 음악",
    "st": "idle"
   },
   "check": {
    "total": 100,
-   "today": 4,
+   "today": 0,
    "unit": "개",
    "now": "최근 출처 2개 통과",
    "st": "idle"
   },
   "refs": {
    "total": 77,
-   "today": 8,
+   "today": 0,
    "unit": "건",
    "now": "최근 참고 3건 · 공공 사진 1장",
    "st": "idle"
   },
   "design": {
    "total": 138,
-   "today": 12,
+   "today": 0,
    "unit": "장",
    "now": "최근 한지와 먹 6장",
    "st": "idle"
